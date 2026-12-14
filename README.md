@@ -33,8 +33,6 @@ Choose **Play** for the native title screen or **Multiplayer** for the in-game
 server list. **Add Server** saves an address and **Direct Connection** joins once.
 For signed packs, quit the game, open **Browse**, select a saved server and choose **Check for mods**.
 
-The [profile menu](docs/LAUNCHER_UI.md#profiles-and-appearance) lets you change your
-name and woodland background. After [one-time setup](launcher/desktop/README.md#online-profiles),
 **Sign in with Microsoft** opens a macOS sign-in window for your Java Edition account.
 **Lobby** offers an optional Poly+ connection after sign-in and consent.
 
@@ -54,17 +52,11 @@ shell and the `windows-mingw` CMake preset.
 
 ## Run
 
-Online mode is the default:
 
 ```bash
 ./build/src/plusmc --host 0.0.0.0 --port 25565 --motd "A +MC server"
 ```
 
-For a local or offline server:
-
-```bash
-./build/src/plusmc --host 0.0.0.0 --port 25565 --offline-mode --motd "A +MC server"
-```
 
 To identify a local server release, point the [metadata reader](tools/vanilla-data/README.md)
 at its installed jar.
